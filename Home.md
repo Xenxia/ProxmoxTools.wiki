@@ -1,6 +1,6 @@
 # Wiki ProxMoxTools
 
 ## VM CLI
- - Install
+ - [Install](https://www.google.com)
  - use
 
