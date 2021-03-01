@@ -12,16 +12,19 @@
 ```
 :~# vm list
 ```
+![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.PNG "LIST")
 
 - Start VM
 ```
 :~# vm start <vmID>
 ```
+![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start.PNG "START")
 
 - Stop VM
 ```
 :~# vm stop <vmID>
 ```
+![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop.PNG "STOP")
 
 - Reboot VM
 ```
