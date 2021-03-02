@@ -41,6 +41,7 @@
 ```
 :~# vm clone <vmID> <newID>
 ```
+═════════════════════════════════════════════════════════════════════════════
 ```
 <vmID>  : between 100 and 999
 <newID> : between 100 and 999 and must not be used by another VM
