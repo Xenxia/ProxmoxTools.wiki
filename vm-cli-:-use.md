@@ -30,6 +30,7 @@
 ```
 :~# vm reboot <vmID>
 ```
+![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot.PNG "REBOOT")
 
 - Delete VM
 ```
