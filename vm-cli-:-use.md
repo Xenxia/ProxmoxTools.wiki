@@ -15,6 +15,7 @@
 ![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.PNG "LIST")
 ![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_status.PNG "LIST")
 ![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_type-r.PNG "LIST")
+![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_name.PNG "LIST")
 
 - Start VM
 ```
