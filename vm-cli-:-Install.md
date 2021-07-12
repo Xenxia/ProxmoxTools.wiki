@@ -6,4 +6,4 @@
 
 ### Or
 
-- use [Installer](https://github.com/Xenxia/ProxmoxTools/releases/download/Download/setup-update.sh)
+- use [Installer](https://github.com/Xenxia/ProxmoxTools/releases/download/Download/setup-update)
