@@ -18,9 +18,9 @@
 ```
 :~# vm start <vmID's>
 ```
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-One.gif" width="40%" height="40%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-Multi.gif" width="40%" height="40%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-all.gif" width="40%" height="40%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-One.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-Multi.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-all.gif" width="45%" height="45%">
 
 - Stop VM
 ```
