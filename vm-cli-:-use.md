@@ -27,15 +27,17 @@
 ```
 :~# vm stop <vmID's>
 ```
-![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.PNG "STOP")
-![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop.PNG "STOP")
+![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-one.gif "STOP")
+![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.gif "STOP")
+![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-all.gif "STOP")
 
 - Reboot VM
 ```
 :~# vm reboot <vmID's>
 ```
-![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.png "REBOOT")
-![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot.png "REBOOT")
+![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-one.gif "REBOOT")
+![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.gif "REBOOT")
+![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-all.gif "REBOOT")
 
 - Get config VM
 ```
