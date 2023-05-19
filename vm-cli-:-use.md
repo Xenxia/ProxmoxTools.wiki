@@ -12,17 +12,16 @@
 ```
 :~# vm list
 ```
-![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.PNG "LIST")
-![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_status.PNG "LIST")
-![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_type-r.PNG "LIST")
-![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list-sort_name.PNG "LIST")
+![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.gif "LIST")
 
 - Start VM
 ```
 :~# vm start <vmID's>
 ```
-![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-multi.PNG "START")
-![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start.PNG "START")
+![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-one.gif "START")
+![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-multi.gif "START")
+![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-all.gif "START")
+
 
 - Stop VM
 ```
