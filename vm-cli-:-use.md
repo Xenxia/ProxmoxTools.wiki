@@ -12,31 +12,31 @@
 ```
 :~# vm list
 ```
-![LIST](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.gif "LIST")
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.gif" width="36%" height="36%">
 
 - Start VM
 ```
 :~# vm start <vmID's>
 ```
-![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-One.gif "START")
-![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-Multi.gif "START")
-![START](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-all.gif "START")
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-One.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-Multi.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-start-all.gif" width="36%" height="36%">
 
 - Stop VM
 ```
 :~# vm stop <vmID's>
 ```
-![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-one.gif "STOP")
-![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.gif "STOP")
-![STOP](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-all.gif "STOP")
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-one.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-all.gif" width="36%" height="36%">
 
 - Reboot VM
 ```
 :~# vm reboot <vmID's>
 ```
-![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-one.gif "REBOOT")
-![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.gif "REBOOT")
-![REBOOT](https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-all.gif "REBOOT")
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-one.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-all.gif" width="36%" height="36%">
 
 - Get config VM
 ```
@@ -55,7 +55,7 @@
 ```
 :~# vm clone <vmID> <newID>
 ```
-═════════════════════════════════════════════════════════════════════════════
+---
 ```
 <vmID>  : between 100 and 999
 <newID> : between 100 and 999 and must not be used by another VM
