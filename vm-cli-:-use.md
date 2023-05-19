@@ -12,7 +12,7 @@
 ```
 :~# vm list
 ```
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.gif" width="50%" height="50%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-list.gif" width="45%" height="45%">
 
 - Start VM
 ```
@@ -26,17 +26,17 @@
 ```
 :~# vm stop <vmID's>
 ```
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-one.gif" width="36%" height="36%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.gif" width="36%" height="36%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-all.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-one.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-multi.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-stop-all.gif" width="45%" height="45%">
 
 - Reboot VM
 ```
 :~# vm reboot <vmID's>
 ```
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-one.gif" width="36%" height="36%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.gif" width="36%" height="36%">
-<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-all.gif" width="36%" height="36%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-one.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-multi.gif" width="45%" height="45%">
+<img src="https://github.com/Xenxia/ProxmoxTool/blob/main/img/vm-reboot-all.gif" width="45%" height="45%">
 
 - Get config VM
 ```
